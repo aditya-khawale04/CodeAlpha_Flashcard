@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "482173000937",
+    "project_id": "flashcardapp-982b1",
+    "storage_bucket": "flashcardapp-982b1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:482173000937:android:bee01ed4e298a8c2fe6478",
+        "android_client_info": {
+          "package_name": "com.example.noodlenotes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCg2o8c7ikhJ3psgb1iPZVTQYuYKe-jXYU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
